@@ -55,7 +55,7 @@ class SettingsPage extends StatelessWidget {
               padding: EdgeInsets.symmetric(horizontal: 6),
               child: Text(
                   'Tes données restent sur ce téléphone. Seuls partent : les points de tes itinéraires vers BRouter tant que ta zone n’est pas téléchargée, ta position arrondie à 1 km vers Open-Meteo, la zone de carte affichée vers les serveurs de tuiles, et, si tu les relies, tes échanges avec Intervals.icu ou Strava.\n\n'
-                  'Cartes © contributeurs OpenStreetMap, OpenMapTiles, OpenFreeMap, CyclOSM. Itinéraires BRouter (MIT). IA Gemma (Apache 2.0). Météo Open-Meteo. Police Barlow (OFL).\n\nVentoux Ride 1.1.0',
+                  'Cartes © contributeurs OpenStreetMap, OpenMapTiles, OpenFreeMap, CyclOSM. Itinéraires BRouter (MIT). IA Gemma (Apache 2.0). Météo Open-Meteo. Police Barlow (OFL).\n\nVentoux Ride 1.1.1',
                   style: T.small)),
         ]));
   }

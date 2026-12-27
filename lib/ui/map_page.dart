@@ -522,7 +522,7 @@ class _MapPageState extends State<MapPage> {
     const rule = {
       Sport.road: 'Uniquement du bitume autorisé aux vélos. Autoroutes, voies rapides, gravier et escaliers exclus.',
       Sport.mtb: 'Chemins, pistes et singletracks autorisés aux vélos. Grands axes évités.',
-      Sport.run: 'Macadam et chemins stabilisés, praticables en chaussures de route. Boue, cailloux et routes sans bas-côté exclus.',
+      Sport.run: 'Macadam et chemins stabilisés, praticables en chaussures de route. Grandes routes sans bas-côté exclues, chemins de terre évités.',
       Sport.trail: 'Sentiers et chemins en priorité, bitume seulement pour relier. Chaussures crantées conseillées.',
       Sport.walk: 'Sentiers, chemins et voies piétonnes. Routes sans bas-côté exclues.',
     };

@@ -56,8 +56,8 @@ class RouteException implements Exception {
     // Chaussures de route : bitume, ou chemin stabilisé (compacté, gravillon fin, grade1).
     const roll = {'compacted', 'fine_gravel', 'sett'};
     if (hw == 'steps') return bad('Escaliers');
-    if (sf != null && !hard.contains(sf) && !roll.contains(sf)) return bad('Sol trop meuble pour des chaussures de route');
-    if (sf == null && (hw == 'path' || hw == 'track' || hw == 'bridleway') && tt != 'grade1') return bad('Chemin de qualité inconnue');
+    if (sf != null && !hard.contains(sf) && !roll.contains(sf)) return bad('Sol meuble', false);
+    if (sf == null && (hw == 'path' || hw == 'track' || hw == 'bridleway') && tt != 'grade1') return bad('Chemin de qualité inconnue', false);
   }
   if (sport == Sport.road && RegExp('bad|horrible|impassable|rough|poor').hasMatch(t['smoothness'] ?? '')) return bad('Chaussée dégradée', false);
   if (sport == Sport.mtb && (hw.startsWith('primary') || hw.startsWith('secondary'))) return bad('Grand axe routier', false);
@@ -332,7 +332,7 @@ class Router {
             p = await route(fixed, sport);
             fixed = _trimSpurs(p, fixed);
           }
-          final s = _cost(p, target, gain);
+          final s = _cost(p, target, gain, sport);
           if (best == null || s < best.$1) best = (s, p);
           final q = target / p.distance;
           if ((q - 1).abs() < tol && overlap(p.pts) < .15 && (gain == null || it >= 2 || (p.gain - gain).abs() < max(120, gain * .25))) break;
@@ -368,10 +368,11 @@ class Router {
     return [for (final f in ok) f.$2];
   }
 
-  double _cost(RoutePlan p, double target, double? gain) =>
+  double _cost(RoutePlan p, double target, double? gain, Sport sport) =>
       (p.distance / target - 1).abs() * 2.5 +
       overlap(p.pts) * 2.2 +
       p.blockedMeters / 200 +
+      (sport == Sport.run ? p.issues.where((i) => !i.blocking).fold(0.0, (s, i) => s + i.meters) / p.distance * 3 : 0) +
       (gain == null ? 0 : (p.gain - gain).abs() / max(150, gain) * .8);
 
   /// Le point `a` est-il à moins de 18 m du tracé autour de `b` ?

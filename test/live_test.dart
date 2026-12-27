@@ -25,7 +25,7 @@ void main() {
   tearDownAll(() => File('build/samples/live.txt').writeAsStringSync(log.toString()));
   const bedoin = (lat: 44.1246, lon: 5.1805), lille = (lat: 50.6366, lon: 3.0635);
   for (final (n, s, at, km) in [
-    ('Lille course route', Sport.run, lille, 8.0), ('Bédoin trail', Sport.trail, bedoin, 10.0),
+    ('Lille course route', Sport.run, lille, 8.0), ('Bédoin course route', Sport.run, bedoin, 8.0), ('Pévèle course route', Sport.run, (lat: 50.5290, lon: 3.1800), 10.0), ('Bédoin trail', Sport.trail, bedoin, 10.0),
   ]) {
     test(n, () async {
       try {

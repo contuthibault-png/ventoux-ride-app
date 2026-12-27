@@ -27,7 +27,8 @@ assign footaccess
 assign fastroad maxspeed=70|80|90|100|110|120|130|rural
 assign toohard sac_scale=alpine_hiking|demanding_alpine_hiking|difficult_alpine_hiking
 
-# Route sans bas-cote : exclue si primaire/secondaire, tres penalisee si tertiaire rapide.
+# Grandes routes sans bas-cote : exclues. Sol meuble ou chemin inconnu : cout tres eleve,
+# pour ne servir que de courte liaison quand il n'existe rien d'autre.
 assign turncost if junction=roundabout then 0 else 60
 assign initialclassifier 0
 assign initialcost 0
@@ -41,10 +42,10 @@ assign costfactor
   else if highway= then 10000
   else if highway=proposed|abandoned|construction|via_ferrata|steps|bridleway then 10000
   else if not footaccess then 10000
-  else if soft then 10000
   else if highway=primary|primary_link|secondary|secondary_link then if hassidewalk then 3 else 10000
-  else if highway=tertiary|tertiary_link then if hassidewalk then 2 else if fastroad then 10000 else 4
-  else if highway=track|path then if hardsurface then 1.0 else if smoothpath then 1.05 else 10000
+  else if highway=tertiary|tertiary_link then if hassidewalk then 2 else if fastroad then 9 else 4
+  else if soft then 14
+  else if highway=track|path then if hardsurface then 1.0 else if smoothpath then 1.05 else 9
   else if highway=footway|pedestrian then 1.0
   else if highway=cycleway then 1.05
   else if highway=living_street then 1.1

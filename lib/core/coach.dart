@@ -369,8 +369,8 @@ CoachReply localCoach(CoachContext c, Wish w) {
   } else {
     intro.write('Je n’ai pas encore assez de données, je pars donc sur du prudent. ');
   }
-  if (asked.hardness > kind.hardness && cap.reason != null) {
-    intro.write('Tu voulais du ${asked.label.toLowerCase()}, mais je le garde pour un meilleur jour : ${cap.reason}. ');
+  if (w.kind != null && asked.hardness > kind.hardness && cap.reason != null) {
+    intro.write('Tu voulais une séance « ${asked.label.toLowerCase()} », mais je la garde pour un meilleur jour : ${cap.reason}. ');
   }
   if (w.pain == 2 || w.pain == 3) intro.write('Pour ${w.painWhere == null ? 'cette douleur' : 'la douleur (${w.painWhere})'} : si elle persiste plus de quelques jours, fais-la voir. ');
   final body = [reason, ...fait, if (fav != null) 'Ton parcours « ${fav.name} » (${(fav.distance / 1000).round()} km) tombe pile.'].join(' ');
