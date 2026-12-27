@@ -108,7 +108,7 @@ class LocalAi extends ChangeNotifier {
   /// Répond mot à mot. `turns` : (estAthlète, texte), du plus ancien au plus récent.
   Stream<String> answer(String system, List<(bool, String)> turns) async* {
     final m = await _load();
-    final chat = await m.openChat(systemInstruction: system, temperature: .4, topK: 30, topP: .9, maxOutputTokens: 320);
+    final chat = await m.openChat(systemInstruction: system, temperature: .2, topK: 20, topP: .9, maxOutputTokens: 320);
     try {
       for (final t in turns) {
         await chat.addQueryChunk(Message.text(text: t.$2, isUser: t.$1));

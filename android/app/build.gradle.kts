@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
@@ -23,7 +25,7 @@ android {
     }
 
     // La clé de l'appli n'est pas dans le dépôt. Sans signing/cle.properties, l'APK reçoit la clé de test.
-    val cle = java.util.Properties().apply {
+    val cle = Properties().apply {
         rootProject.file("../signing/cle.properties").takeIf { it.exists() }?.inputStream()?.use { load(it) }
     }
     if (cle.isNotEmpty()) signingConfigs {

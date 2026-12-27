@@ -20,7 +20,12 @@ void main() {
         ("J'ai seulement 35 min aujourd'hui", 62), ('Je veux faire du VO2 max mais jambes lourdes et mal dormi', 41), ("J'ai 1h30 et je suis en pleine forme", 84),
         ("C'est quoi la FTP ?", 70), ('Que manger pour une sortie de 4 heures ?', 70), ('Pourquoi je dois rouler lentement ?', 70), ("J'ai mal au genou depuis hier", 60), ('Quel est le record du monde de l’heure ?', 70),
       ]) {
-        final c = ctx(r, Checkin(day: now, legs: r < 50 ? 2 : 4)), w = parseWish(q), note = isQuestion(q) && w.minutes == null && w.pain == 0, d = note ? null : localCoach(c, w), f = findNotes(q);
+        final c = ctx(r, Checkin(day: now, legs: r < 50 ? 2 : 4)), w = parseWish(q), f = findNotes(q), d = isNote(q, w, f) ? null : localCoach(c, w);
+        if (w.pain > 0) {
+          // ignore: avoid_print
+          print('### $q\n[sans IA] ${d!.text}\n');
+          continue;
+        }
         final sw = Stopwatch()..start();
         var out = '';
         await for (final s in ai.answer(aiPrompt(c, decision: d, facts: [for (final n in f) '${n.title} : ${n.text}']), [(true, q)])) {

@@ -761,11 +761,12 @@ class AppState extends ChangeNotifier {
     if (prev == null || DateTime.now().difference(prev.at).inHours >= 4) _wish = Wish();
     final w = parseWish(text), last = chat.reversed.where((m) => m.session != null).firstOrNull?.session;
     if (last != null) adjustWish(w, text, last);
-    _wish.merge(w);
+    final facts = findNotes(text), note = isNote(text, w, facts);
+    // « Que manger pour 4 h ? » ne fixe pas la durée de la prochaine séance.
+    if (!note) _wish.merge(w);
     thinking = true;
     await _push(ChatMsg(true, text));
     try {
-      final note = isQuestion(text) && w.minutes == null && !w.medical && w.pain == 0, facts = findNotes(text);
       final CoachReply r;
       if (note && facts.isNotEmpty) {
         r = CoachReply(facts.first.text, quick: const ['Que faire aujourd’hui ?', 'J’ai 1 h']);
@@ -777,7 +778,7 @@ class AppState extends ChangeNotifier {
             ? CoachReply('${x.text} Dis-moi ton temps disponible et l’état de tes jambes, j’ajusterai.', session: x.session, route: x.route, quick: const ['J’ai 35 min', 'J’ai 1h30', 'Jambes lourdes', 'En pleine forme'])
             : x;
       }
-      final useAi = ai.usable && !_wish.medical, hidden = acts.any((a) => a.stravaApiOnly);
+      final useAi = ai.usable && !_wish.medical && (note || _wish.pain == 0) && w.pain == 0, hidden = acts.any((a) => a.stravaApiOnly);
       final m = ChatMsg(false, r.text, session: r.session, routeId: r.route?.id, quick: r.quick, live: useAi);
       await _push(m);
       if (useAi) await _aiText(m, r, facts, hidden);

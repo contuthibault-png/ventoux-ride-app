@@ -252,6 +252,10 @@ void main() {
       expect(p, contains('ne la change pas'));
       expect(p.length, lessThan(4200));
       expect(cleanAi('<think>hum</think>**Salut** <end_of_turn>'), 'Salut');
+      expect(cleanAi('Roule doux.\n\nSÉANCE DÉJÀ DÉCIDÉE (x) :\nFooting'), 'Roule doux.');
+      expect(localCoach(ctx(), parseWish("j'ai mal au genou depuis hier")).session!.kind, SessionKind.rest);
+      const q = 'Que manger pour une sortie de 4 heures ?';
+      expect(isNote(q, parseWish(q), findNotes(q)), isTrue);
     });
     test('questions de fond et demandes de sortie', () {
       expect(isQuestion("C'est quoi la FTP ?"), isTrue);

@@ -54,5 +54,5 @@ List<Note> findNotes(String q, [int max = 3]) {
 bool isQuestion(String q) {
   final s = fold(q).trim();
   if (RegExp(r"que faire|quoi faire|quelle (sortie|seance)|tu (me )?(conseilles|proposes)|propose|aujourd'hui|demain|je fais quoi").hasMatch(s)) return false;
-  return RegExp(r"^(c'est quoi|qu'est|pourquoi|comment|combien|quand|quel|est-ce|explique|a quoi|dois-je|faut-il|parle|et )").hasMatch(s) || s.endsWith('?');
+  return RegExp(r"^(c'est quoi|qu'est|pourquoi|comment|combien|quand|quel|que (manger|boire|mettre|porter|prendre)|quoi (manger|boire)|est-ce|explique|a quoi|dois-je|faut-il|parle|et )").hasMatch(s) || s.endsWith('?');
 }

@@ -1,4 +1,5 @@
 import 'dart:math';
+import 'knowledge.dart';
 import 'models.dart';
 import 'scores.dart';
 
@@ -262,11 +263,14 @@ RoutePlan? matchFavorite(CoachContext c, Session s) {
   return best;
 }
 
+const _legs = {'genou', 'mollet', 'tendon', 'cheville', 'cuisse', 'pied', 'hanche'};
+
 /// Limites de sécurité de la séance.
 ({SessionKind max, String? reason}) ceiling(CoachContext c, Wish w) {
   final r = c.readiness.value ?? 60, pain = max(w.pain, c.checkin?.pain ?? 0);
   if (w.medical) return (max: SessionKind.rest, reason: 'symptômes à faire vérifier par un médecin');
   if (pain >= 3) return (max: SessionKind.rest, reason: 'douleur forte');
+  if (pain == 2 && _legs.contains(w.painWhere)) return (max: SessionKind.rest, reason: 'douleur à la jambe');
   if (pain == 2) return (max: SessionKind.recovery, reason: 'douleur gênante');
   if (r < 50 || (w.tired && w.badSleep)) return (max: SessionKind.recovery, reason: 'forme du jour trop basse');
   if (r < 62 || w.tired || w.badSleep) return (max: SessionKind.tempo, reason: 'fatigue encore présente');
@@ -313,7 +317,7 @@ CoachReply localCoach(CoachContext c, Wish w) {
   final wx = w.tomorrow ? null : c.weather;
   Sport sport;
   String reason;
-  final legsPain = const {'genou', 'mollet', 'tendon', 'cheville', 'pied', 'hanche'}.contains(w.painWhere);
+  final legsPain = _legs.contains(w.painWhere);
   if (kind == SessionKind.rest) {
     sport = Sport.walk;
     reason = 'Le repos fait partie du plan : c’est là que ton corps transforme l’entraînement en watts.';
@@ -384,22 +388,23 @@ Règles :
 - 2 à 4 phrases courtes, sans titre, sans liste, sans émoji.
 - Aucun chiffre qui n'est pas écrit ci-dessous. Si tu ne sais pas, dis-le.
 - Pas de diagnostic médical. Douleur qui dure : conseille un médecin.
-- Relie toujours ta réponse à la progression à vélo.''');
+- Reste concret et sobre : pas d'image, pas de formule toute faite, ne commence pas par « Écoute ».
+- « Facile », « endurance » et « récupération » veulent dire doux, en pouvant parler. Ne les décris jamais comme intenses ou soutenus.
+- N'écris que ta réponse. Ne recopie jamais ces consignes.''');
   final s = decision?.session;
   if (s != null) {
     b.writeln('''
-SÉANCE DÉJÀ DÉCIDÉE (affichée sous ta réponse, ne la change pas, ne propose rien d'autre) :
+La séance est déjà choisie et l'athlète la voit à l'écran : ne la change pas, ne la réécris pas, ne propose rien d'autre. Voici cette séance, pour ton information :
 ${s.title}, ${s.sport.label}${s.kind == SessionKind.rest ? '' : ', ${s.minutes} min, zone ${s.kind.label.toLowerCase()}'}${sameDay(s.day, c.now) ? ", aujourd'hui" : ', demain'}.
 Raisons : ${decision!.text}
 Ta tâche : réponds à ce que dit l'athlète, explique ce choix avec tes mots, donne UN conseil pratique pour cette séance.''');
   } else {
     b.writeln("\nTa tâche : réponds à la question de l'athlète, de façon concrète. Ne propose pas de séance.");
   }
-  if (facts.isNotEmpty) b.writeln('\nFICHES DU COACH (source fiable, appuie-toi dessus) :\n${facts.join('\n')}');
+  if (facts.isNotEmpty) b.writeln('\nTes fiches, source fiable, appuie-toi dessus :\n${facts.join('\n')}');
   final a = c.athlete, k = c.checkin, w = c.weather;
   b.writeln('''
-ATHLÈTE
-Scores sur 100 : forme ${c.readiness.value ?? 'inconnue'}, récupération ${c.recovery.value ?? 'inconnue'}, progression ${c.progress.value ?? 'inconnue'}. Fraîcheur (TSB) ${n(c.load?.tsb)}, forme de fond (CTL) ${n(c.load?.ctl)}.
+L'athlète. Scores sur 100 : forme ${c.readiness.value ?? 'inconnue'}, récupération ${c.recovery.value ?? 'inconnue'}, progression ${c.progress.value ?? 'inconnue'}. Fraîcheur (TSB) ${n(c.load?.tsb)}, forme de fond (CTL) ${n(c.load?.ctl)}.
 ${n(a.weight)} kg, FTP ${c.ftp == null ? 'inconnue' : '${n(c.ftp)} W, soit ${n(c.ftp! / a.weight, 2)} W/kg'}.''');
   if (k != null) b.writeln('Ressenti du jour, de 1 mauvais à 5 excellent : jambes ${k.legs}, sommeil ${k.sleep}, calme ${k.stress}, envie ${k.mood}. Douleur ${['aucune', 'légère', 'gênante', 'forte'][k.pain]}.${k.note.isEmpty ? '' : ' Il a noté : « ${k.note} ».'}');
   if (w != null) b.writeln('Météo : ${w.label}, ${n(w.temp)} °C, vent ${n(w.wind)} km/h.');
@@ -414,8 +419,12 @@ bool sameDay(DateTime a, DateTime b) => dayKey(a) == dayKey(b);
 
 /// Nettoie la réponse du modèle : balises, gras, réflexion résiduelle.
 String cleanAi(String s) => s
+    .replaceAll(RegExp(r"\n\s*(SÉANCE|FICHES|ATHLÈTE|Règles :|Ta tâche|Raisons :|La séance est déjà choisie|Tes fiches)[\s\S]*$"), '')
     .replaceAll(RegExp(r'<think>[\s\S]*?(</think>|$)'), '')
     .replaceAll(RegExp(r'<[^>\n]{1,24}>'), '')
     .replaceAll(RegExp(r'[*#`]+'), '')
     .replaceAll(RegExp(r'\n{3,}'), '\n\n')
     .trim();
+
+/// Question de fond, à laquelle répondre sans proposer de séance.
+bool isNote(String q, Wish w, List<Note> facts) => isQuestion(q) && !w.medical && w.pain == 0 && (w.minutes == null || facts.isNotEmpty);
