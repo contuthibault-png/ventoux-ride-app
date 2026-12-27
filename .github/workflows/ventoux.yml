@@ -1,0 +1,92 @@
+name: Ventoux Ride APK
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: write, actions: read }
+jobs:
+  apk:
+    # Économise le quota : rien ne se lance sans [apk], [emu], [ia] ou [moteur] dans le message.
+    if: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: "21" }
+      - uses: subosito/flutter-action@v2
+        with: { channel: stable, flutter-version: 3.50.4, cache: true }
+      - name: Analyse et tests
+        run: |
+          mkdir -p /tmp/out build/samples
+          flutter pub get 2>&1 | tail -5
+          flutter analyze --no-fatal-infos --no-fatal-warnings > /tmp/out/analyze.txt 2>&1; echo "analyze $?" > /tmp/out/STATUS
+          flutter test test/core_test.dart > /tmp/out/tests.txt 2>&1; echo "tests $?" >> /tmp/out/STATUS
+          if grep -q '\[live\]' <<< "${{ github.event.head_commit.message }}"; then curl -sS https://brouter.de/brouter/profiles2/lookups.dat -o /tmp/out/lookups.dat; for p in road mtb foot; do echo "$p $(curl -sS --data-binary @assets/profiles/$p.brf https://brouter.de/brouter/profile | tr '\n' ' ')" >> /tmp/out/profils.txt; done; flutter test test/live_test.dart > /tmp/out/live-tests.txt 2>&1; echo "live $?" >> /tmp/out/STATUS; fi
+          cp -r build/samples pubspec.lock /tmp/out/ || true
+        shell: bash {0}
+      - name: Moteur et fonds de carte
+        if: ${{ contains(github.event.head_commit.message, '[moteur]') }}
+        continue-on-error: true
+        shell: bash {0}
+        run: bash tool/verif.sh
+      - name: Reprendre l'APK précédent
+        if: ${{ github.event_name != 'workflow_dispatch' && !contains(github.event.head_commit.message, '[apk]') }}
+        shell: bash {0}
+        run: |
+          git fetch -q --depth 1 origin apk; mkdir -p /tmp/out/u
+          git archive FETCH_HEAD a-signer.apk u | tar x -C /tmp/out; cat /tmp/out/u/p.* > /tmp/universel.apk; ls -la /tmp/universel.apk
+      - name: APK
+        if: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[apk]') }}
+        run: |
+          if grep -q '  error •' /tmp/out/analyze.txt; then echo "apk annule" >> /tmp/out/STATUS; exit 1; fi
+          flutter build apk --release --target-platform android-arm64,android-arm,android-x64 > /tmp/out/build.txt 2>&1; echo "apk $?" >> /tmp/out/STATUS
+          U=build/app/outputs/flutter-apk/app-release.apk; B=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          if [ -f $U ]; then
+            cp $U /tmp/universel.apk; cp $U /tmp/t.apk; mkdir -p /tmp/out/u; split -b 60M $U /tmp/out/u/p.
+            zip -q -d /tmp/t.apk 'lib/x86_64/*'
+            # Signature définitive faite hors de GitHub : la clé n'est jamais en ligne.
+            $B/zipalign -f -P 16 4 /tmp/t.apk /tmp/out/a-signer.apk
+            ls -la /tmp/universel.apk /tmp/out/*.apk > /tmp/out/tailles.txt
+            unzip -l $U | sort -k1 -n -r | head -25 > /tmp/out/poids.txt
+          fi
+        shell: bash {0}
+      - name: Essai sur émulateur
+        if: ${{ contains(github.event.head_commit.message, '[emu]') }}
+        continue-on-error: true
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/share/swift /opt/hostedtoolcache/CodeQL /usr/local/lib/android/sdk/ndk ~/.gradle/caches build/app/intermediates
+          df -h / | tail -1
+          pip install -q --break-system-packages pillow
+          sudo udevadm control --reload-rules || true
+          ls -la /tmp/*.apk
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Émulateur
+        if: ${{ contains(github.event.head_commit.message, '[emu]') }}
+        continue-on-error: true
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: bash tool/emu.sh
+      - name: IA locale
+        if: ${{ contains(github.event.head_commit.message, '[ia]') }}
+        continue-on-error: true
+        shell: bash {0}
+        run: |
+          sudo apt-get update -qq; sudo mkdir -p /etc/NetworkManager/conf.d; printf "[keyfile]\nunmanaged-devices=*\n" | sudo tee /etc/NetworkManager/conf.d/0-ci.conf; sudo apt-get install -y -qq network-manager ninja-build clang cmake pkg-config libgtk-3-dev libsecret-1-dev libstdc++-14-dev xvfb > /dev/null 2>&1; sudo systemctl start NetworkManager; systemctl is-active NetworkManager
+          flutter create --platforms linux . > /dev/null
+          flutter pub add 'dev:integration_test:{"sdk":"flutter"}' > /dev/null
+          mkdir -p integration_test && cp test/ia_locale.dart integration_test/ia_test.dart
+          timeout 1500 xvfb-run -a flutter test integration_test/ia_test.dart -d linux > /tmp/out/ia.txt 2>&1; echo "ia $?" >> /tmp/out/STATUS
+      - name: Publier
+        if: always()
+        run: |
+          cd /tmp/out && git init -q -b apk && git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A -f && git commit -qm out
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" apk

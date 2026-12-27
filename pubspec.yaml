@@ -1,0 +1,47 @@
+name: ventoux_ride
+description: Coach vélo personnel (route et VTT) avec entraînement croisé.
+publish_to: none
+version: 1.1.0+2
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  maplibre_gl: ^0.28.1
+  flutter_edge_ai: ^2.9.6
+  flutter_edge_ai_litertlm: ^1.25.2
+  http: ^1.7.0
+  sqflite: ^2.4.8
+  path_provider: ^2.1.7
+  path: ^1.9.1
+  share_plus: ^13.3.1
+  url_launcher: ^6.3.3
+  geolocator: ^14.2.0
+  file_picker: ^13.6.3
+  archive: ^4.8.3
+  xml: ^7.4.0
+  flutter_secure_storage: ^11.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/profiles/
+    - assets/map/
+  fonts:
+    - family: Barlow
+      fonts:
+        - { asset: assets/fonts/Barlow-400.ttf, weight: 400 }
+        - { asset: assets/fonts/Barlow-500.ttf, weight: 500 }
+        - { asset: assets/fonts/Barlow-600.ttf, weight: 600 }
+    - family: BarlowCondensed
+      fonts:
+        - { asset: assets/fonts/BarlowCondensed-500.ttf, weight: 500 }
+        - { asset: assets/fonts/BarlowCondensed-600.ttf, weight: 600 }
+        - { asset: assets/fonts/BarlowCondensed-700.ttf, weight: 700 }

@@ -1,0 +1,8 @@
+signing/
+*.keystore
+*.jks
+build/
+.dart_tool/
+.gradle/
+local.properties
+*.apk

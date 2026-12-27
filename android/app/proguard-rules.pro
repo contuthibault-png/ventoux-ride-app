@@ -1,0 +1,3 @@
+-keep class btools.** { *; }
+-keep class org.maplibre.** { *; }
+-dontwarn btools.**
