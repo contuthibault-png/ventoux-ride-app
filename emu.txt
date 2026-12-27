@@ -1,0 +1,47 @@
+b'Performing Streamed Install\nSuccess\n'
+ABSENT Wait
+ok Explorer avec
+ok Sorties
+ok Tour des Dentelles
+ok Plein
+ok 35 min
+ABSENT FTP
+ok Partir de
+depart None
+ok Annuler
+ok Fermer
+ok Télécharger
+zone apres 0 s
+ok Trouver une boucle
+poignee (247, 699, 156)
+ok Fermer
+ok Trouver une boucle
+ok Annuler
+ok Fermer
+ok VTT
+ok Trouver une boucle
+ok Fermer
+ok Trail
+ok Trouver une boucle
+ok Fermer
+ok Course
+ok Trouver une boucle
+ok Colorer
+ok Fond de carte
+ok Nuit
+ok Fond de carte
+ok Vélo détaillé
+ok Fond de carte
+ok Jour
+ok Prévoir
+ok Demain
+ok Importer
+ABSENT export_123
+ok Show roots
+ok Downloads
+ok export_123
+ok Sorties
+ok Réglages
+ok Coach et IA
+ok Sorties iGPSPORT
+ok Itinéraires hors

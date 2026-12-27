@@ -1,0 +1,2 @@
+-rw-r--r-- 1 runner runner  89692468 Dec 27 16:06 /tmp/out/a-signer.apk
+-rw-r--r-- 1 runner runner 124383480 Dec 27 16:06 /tmp/universel.apk

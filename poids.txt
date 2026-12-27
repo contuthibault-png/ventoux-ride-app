@@ -1,0 +1,25 @@
+126832130                     511 files
+ 25624592  1981-01-01 01:01   lib/arm64-v8a/libLiteRtLm.so
+ 12467680  1981-01-01 01:01   lib/x86_64/libflutter.so
+ 11534920  1981-01-01 01:01   lib/armeabi-v7a/libapp.so
+ 11423144  1981-01-01 01:01   lib/x86_64/libmaplibre.so
+ 11346608  1981-01-01 01:01   lib/arm64-v8a/libflutter.so
+ 11042072  1981-01-01 01:01   lib/arm64-v8a/libmaplibre.so
+ 10617816  1981-01-01 01:01   lib/x86_64/libapp.so
+ 10290136  1981-01-01 01:01   lib/arm64-v8a/libapp.so
+  8458724  1981-01-01 01:01   lib/armeabi-v7a/libflutter.so
+  8054608  1981-01-01 01:01   lib/armeabi-v7a/libmaplibre.so
+  3809276  1981-01-01 01:01   classes.dex
+   313571  1981-01-01 01:01   assets/flutter_assets/NOTICES.Z
+   290396  1981-01-01 01:01   resources.arsc
+   132737  1981-01-01 01:01   assets/PublicSuffixDatabase.list
+   131792  1981-01-01 01:01   lib/arm64-v8a/libdartjni.so
+   117104  1981-01-01 01:01   lib/x86_64/libdartjni.so
+    81892  1981-01-01 01:01   lib/armeabi-v7a/libdartjni.so
+    72272  1981-01-01 01:01   assets/flutter_assets/assets/fonts/Barlow-600.ttf
+    72124  1981-01-01 01:01   assets/flutter_assets/assets/fonts/BarlowCondensed-700.ttf
+    72068  1981-01-01 01:01   assets/flutter_assets/assets/fonts/BarlowCondensed-600.ttf
+    68948  1981-01-01 01:01   assets/flutter_assets/assets/fonts/Barlow-400.ttf
+    68304  1981-01-01 01:01   assets/flutter_assets/assets/fonts/Barlow-500.ttf
+    67128  1981-01-01 01:01   assets/flutter_assets/assets/fonts/BarlowCondensed-500.ttf
+    31604  1981-01-01 01:01   assets/flutter_assets/assets/profiles/lookups.dat

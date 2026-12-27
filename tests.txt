@@ -1,0 +1,54 @@
+litertlm_dart: Downloading litertlm native libs from https://github.com/DenisovAV/flutter_edge_ai/releases/download/native-v0.21.0/litertlm-linux_x86_64.tar.gz ...
+
+litertlm_dart: Checksum verified (litertlm-linux_x86_64.tar.gz)
+
+litertlm_dart: litertlm libs cached to /home/runner/.cache/litertlm_dart/native/native-v0.21.0/linux_x86_64
+
+
+::group::✅ Passing tests
+✅ Métriques 1 h à FTP = 100 TSS, IF 1
+✅ Métriques NP d’un effort variable dépasse la moyenne
+✅ Métriques 1 h à la FC seuil = 100
+✅ Métriques rTSS : 1 h à l’allure seuil = 100
+✅ Métriques Montée sans capteur : FTP estimée crédible et VAM
+✅ Métriques Dérive cardiaque
+✅ Métriques Pauses exclues du temps de déplacement
+✅ Charge et scores CTL et ATL convergent vers la charge constante
+✅ Charge et scores La course compte dans la charge globale, pas dans la CTL vélo
+✅ Charge et scores Récupération : le repos fait monter, la course coûte plus que le vélo
+✅ Charge et scores Forme : bornes, douleur plafonnée, sans données
+✅ Charge et scores Progression monte quand la FTP monte
+✅ Fichiers Parcours FIT : relu à l’identique
+✅ Fichiers Séance FIT
+✅ Fichiers GPX : altitude et consignes
+✅ Fichiers TCX et GPX avec capteurs
+✅ Fichiers Trace compressée réversible
+✅ Fichiers Archive Strava en français
+✅ Doublons même sortie, compteur et Strava
+✅ Doublons erreur de fuseau
+✅ Doublons aller-retour travail : deux sorties distinctes
+✅ Doublons sports différents
+✅ Doublons fusion : la trace riche gagne, le titre Strava reste
+✅ Coach compréhension du français
+✅ Coach 35 min : à pied, pas à vélo
+✅ Coach en forme, du temps : vélo qui pique
+✅ Coach jambes lourdes et forme basse : marche
+✅ Coach VO₂ demandé mais fatigué : refusé
+✅ Coach douleur poitrine : aucune séance
+✅ Coach verglas : pas de vélo
+✅ Coach parcours favori proposé
+✅ Coach IA locale : consignes et nettoyage
+✅ Coach questions de fond et demandes de sortie
+✅ Coach trail reconnu
+✅ Coach toutes les séances tiennent dans la durée
+✅ Analyse courbe de puissance décroissante
+✅ Analyse volume par semaine et répartition
+✅ Analyse tranches
+✅ Parcours modifiable assemblage de deux tronçons à angle droit
+✅ Parcours modifiable points de passage conservés
+✅ Règles de circulation route
+✅ Règles de circulation course sur route ou trail
+✅ Règles de circulation VTT et pied
+::endgroup::
+
+🎉 43 tests passed.

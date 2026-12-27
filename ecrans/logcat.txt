@@ -1,0 +1,654 @@
+12-27 16:09:16.342  4845  4875 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(105)] Using the Impeller rendering backend (OpenGLES).
+12-27 16:09:16.604  4845  4874 W FlutterJNI: FlutterJNI.loadLibrary called more than once
+12-27 16:09:16.604  4845  4871 W FlutterJNI: FlutterJNI.prefetchDefaultFontManager called more than once
+12-27 16:09:16.610  4845  4845 W FlutterJNI: FlutterJNI.init called more than once
+12-27 16:09:16.896  4845  4845 D FlutterGeolocator: Creating service.
+12-27 16:09:16.899  4845  4845 D FlutterGeolocator: Binding to location service.
+12-27 16:09:16.946  4845  4845 D FlutterGeolocator: Flutter engine connected. Connected engine count 1
+12-27 16:09:52.058  5653  5653 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:09:52.071  5653  5653 I AndroidRuntime: Using default boot image
+12-27 16:09:52.071  5653  5653 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:09:52.289  5653  5653 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:09:53.422  5653  5653 D AndroidRuntime: Shutting down VM
+12-27 16:11:13.620  6106  6106 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:11:13.632  6106  6106 I AndroidRuntime: Using default boot image
+12-27 16:11:13.632  6106  6106 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:11:13.781  6106  6106 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:11:14.868  6106  6106 D AndroidRuntime: Shutting down VM
+12-27 16:11:19.362  6146  6146 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:11:19.367  6146  6146 I AndroidRuntime: Using default boot image
+12-27 16:11:19.367  6146  6146 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:11:19.466  6146  6146 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:11:20.535  6146  6146 D AndroidRuntime: Shutting down VM
+12-27 16:11:21.966   517  2423 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#0,0", 996 x 788, modeId 2, renderFrameRate 60.0, defaultModeId 2, supportedModes [{id=2, width=996, height=788, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=1134060475 displayWidth=996 displayHeight=788 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:11:21.968   517  2423 I LogicalDisplayMapper: Adding new display: 2: DisplayInfo{"flutter-vd#0", displayId 2, displayGroupId 0, FLAG_PRIVATE, real 996 x 788, largest app 996 x 788, smallest app 996 x 788, appVsyncOff 0, presDeadline 16666666, mode 260.0, defaultMode 2, modes [{id=2, width=996, height=788, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:fr.contu.ventoux_ride,10192,flutter-vd#0,0", app 996 x 788, density 420 (420.0 x 420.0) dpi, layerStack 2, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner fr.contu.ventoux_ride (uid 10192), removeMode 1, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}
+12-27 16:11:21.985   517   535 I DisplayDevice: [2] Layerstack set to 2 for virtual:fr.contu.ventoux_ride,10192,flutter-vd#0,0
+12-27 16:11:22.021  4845  6184 I Mbgl-EGLConfigChooser: In emulator: false
+12-27 16:11:22.203  4845  6192 I Mbgl    : {RenderThread 75}[General]: GPU Identifier: Android Emulator OpenGL ES Translator (Google SwiftShader)
+12-27 16:11:40.265   517  1673 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#0,0", 996 x 788, modeId 2, renderFrameRate 60.0, defaultModeId 2, supportedModes [{id=2, width=996, height=788, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=1134060475 displayWidth=996 displayHeight=788 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:11:43.317   517  2488 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"flutter-vd#1": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#1,0", 996 x 788, modeId 3, renderFrameRate 60.0, defaultModeId 3, supportedModes [{id=3, width=996, height=788, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=1134060475 displayWidth=996 displayHeight=788 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:11:43.318   517  2488 I LogicalDisplayMapper: Adding new display: 3: DisplayInfo{"flutter-vd#1", displayId 3, displayGroupId 0, FLAG_PRIVATE, real 996 x 788, largest app 996 x 788, smallest app 996 x 788, appVsyncOff 0, presDeadline 16666666, mode 360.0, defaultMode 3, modes [{id=3, width=996, height=788, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:fr.contu.ventoux_ride,10192,flutter-vd#1,0", app 996 x 788, density 420 (420.0 x 420.0) dpi, layerStack 3, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner fr.contu.ventoux_ride (uid 10192), removeMode 1, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}
+12-27 16:11:43.371   517   535 I DisplayDevice: [3] Layerstack set to 3 for virtual:fr.contu.ventoux_ride,10192,flutter-vd#1,0
+12-27 16:11:43.465  4845  6269 I Mbgl-EGLConfigChooser: In emulator: false
+12-27 16:11:46.495  6289  6289 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:11:46.553  6289  6289 I AndroidRuntime: Using default boot image
+12-27 16:11:46.553  6289  6289 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:11:46.828  6289  6289 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:11:47.908  6289  6289 D AndroidRuntime: Shutting down VM
+12-27 16:11:48.793   517  2490 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"flutter-vd#2": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#2,0", 1080 x 1327, modeId 4, renderFrameRate 60.0, defaultModeId 4, supportedModes [{id=4, width=1080, height=1327, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=-559974101 displayWidth=1080 displayHeight=1327 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:11:48.793   517  2490 I LogicalDisplayMapper: Adding new display: 4: DisplayInfo{"flutter-vd#2", displayId 4, displayGroupId 0, FLAG_PRIVATE, real 1080 x 1327, largest app 1080 x 1327, smallest app 1080 x 1327, appVsyncOff 0, presDeadline 16666666, mode 460.0, defaultMode 4, modes [{id=4, width=1080, height=1327, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:fr.contu.ventoux_ride,10192,flutter-vd#2,0", app 1080 x 1327, density 420 (420.0 x 420.0) dpi, layerStack 4, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner fr.contu.ventoux_ride (uid 10192), removeMode 1, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}
+12-27 16:11:48.847   517   535 I DisplayDevice: [4] Layerstack set to 4 for virtual:fr.contu.ventoux_ride,10192,flutter-vd#2,0
+12-27 16:11:49.136  4845  6314 I Mbgl-EGLConfigChooser: In emulator: false
+12-27 16:11:59.529   517  2269 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"flutter-vd#2": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#2,0", 1080 x 1327, modeId 4, renderFrameRate 60.0, defaultModeId 4, supportedModes [{id=4, width=1080, height=1327, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=-559974101 displayWidth=1080 displayHeight=1327 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:12:00.731   517  1762 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"flutter-vd#1": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#1,0", 996 x 788, modeId 3, renderFrameRate 60.0, defaultModeId 3, supportedModes [{id=3, width=996, height=788, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=1134060475 displayWidth=996 displayHeight=788 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:12:05.315  6356  6356 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:12:05.321  6356  6356 I AndroidRuntime: Using default boot image
+12-27 16:12:05.321  6356  6356 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:12:05.421  6356  6356 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:12:06.499  6356  6356 D AndroidRuntime: Shutting down VM
+12-27 16:12:11.509  6385  6385 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:12:11.513  6385  6385 I AndroidRuntime: Using default boot image
+12-27 16:12:11.513  6385  6385 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:12:11.600  6385  6385 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:12:12.649  6385  6385 D AndroidRuntime: Shutting down VM
+12-27 16:12:14.988   517   531 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"flutter-vd#3": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#3,0", 1080 x 1109, modeId 5, renderFrameRate 60.0, defaultModeId 5, supportedModes [{id=5, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=467826351 displayWidth=1080 displayHeight=1109 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:12:14.989   517   531 I LogicalDisplayMapper: Adding new display: 5: DisplayInfo{"flutter-vd#3", displayId 5, displayGroupId 0, FLAG_PRIVATE, real 1080 x 1109, largest app 1080 x 1109, smallest app 1080 x 1109, appVsyncOff 0, presDeadline 16666666, mode 560.0, defaultMode 5, modes [{id=5, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:fr.contu.ventoux_ride,10192,flutter-vd#3,0", app 1080 x 1109, density 420 (420.0 x 420.0) dpi, layerStack 5, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner fr.contu.ventoux_ride (uid 10192), removeMode 1, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}
+12-27 16:12:15.006   517   535 I DisplayDevice: [5] Layerstack set to 5 for virtual:fr.contu.ventoux_ride,10192,flutter-vd#3,0
+12-27 16:12:15.117  4845  6414 I Mbgl-EGLConfigChooser: In emulator: false
+12-27 16:12:28.570  6435  6435 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:12:28.574  6435  6435 I AndroidRuntime: Using default boot image
+12-27 16:12:28.574  6435  6435 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:12:28.674  6435  6435 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:12:29.761  6435  6435 D AndroidRuntime: Shutting down VM
+12-27 16:12:36.017  4845  6200 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:12:37.714  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:37.914  4845  6202 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:12:37.914  4845  6495 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:12:37.954  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:38.015  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:38.234  4845  6495 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:12:38.235  4845  6202 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:12:38.248  4845  6200 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:12:38.273  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:38.458  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:38.621  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:38.838  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:39.070  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:39.158  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:39.358  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:39.489  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:39.663  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:39.860  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:12:42.490  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:18.633  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:18.700  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:18.905  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:19.147  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:19.228  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:31.114  6593  6593 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:13:31.119  6593  6593 I AndroidRuntime: Using default boot image
+12-27 16:13:31.119  6593  6593 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:13:31.220  6593  6593 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:13:31.305  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:31.384  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:32.301  6593  6593 D AndroidRuntime: Shutting down VM
+12-27 16:13:32.306  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:32.389  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:32.482  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:32.552  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:33.191  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:33.271  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:33.310  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:33.360  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:33.428  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:33.504  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:33.597  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:33.653  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:33.801  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:33.872  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:33.962  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.017  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.077  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.147  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.222  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.290  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.389  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.450  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.531  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.591  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.657  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.716  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.784  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:34.869  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:35.016  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:35.078  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:35.165  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:35.243  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:35.297  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:35.354  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:35.450  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:35.518  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:35.667  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:35.745  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:35.813  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:35.948  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:36.027  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:36.093  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:36.211  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:36.318  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:36.392  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:36.448  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:36.673  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:36.838  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:37.006  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:37.158  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:37.339  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:40.816  6638  6638 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:13:40.821  6638  6638 I AndroidRuntime: Using default boot image
+12-27 16:13:40.821  6638  6638 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:13:40.925  6638  6638 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:13:40.972  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:41.055  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:41.140  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:41.983  6638  6638 D AndroidRuntime: Shutting down VM
+12-27 16:13:41.988  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:42.059  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:42.152  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:42.221  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:13:46.434  6670  6670 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:13:46.439  6670  6670 I AndroidRuntime: Using default boot image
+12-27 16:13:46.439  6670  6670 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:13:46.548  6670  6670 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:13:47.635  6670  6670 D AndroidRuntime: Shutting down VM
+12-27 16:13:57.756  6708  6708 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:13:57.760  6708  6708 I AndroidRuntime: Using default boot image
+12-27 16:13:57.761  6708  6708 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:13:57.906  6708  6708 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:14:04.837  6708  6708 D AndroidRuntime: Shutting down VM
+12-27 16:14:07.263  6737  6737 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:14:07.269  6737  6737 I AndroidRuntime: Using default boot image
+12-27 16:14:07.269  6737  6737 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:14:07.370  6737  6737 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:14:08.453  6737  6737 D AndroidRuntime: Shutting down VM
+12-27 16:14:09.798  4845  4845 I flutter : itineraire local en echec : PlatformException(route, target island detected for section 1, null, null)
+12-27 16:14:10.084  4845  4845 I flutter : itineraire local 5 points : 759 ms
+12-27 16:14:10.156  4845  4845 I flutter : itineraire local 5 points : 832 ms
+12-27 16:14:10.288  4845  4845 I flutter : itineraire local 5 points : 203 ms
+12-27 16:14:10.372  4845  4845 I flutter : itineraire local 5 points : 573 ms
+12-27 16:14:10.503  4845  4845 I flutter : itineraire local 5 points : 213 ms
+12-27 16:14:10.590  4845  4845 I flutter : itineraire local 5 points : 432 ms
+12-27 16:14:10.809  4845  4845 I flutter : itineraire local 5 points : 430 ms
+12-27 16:14:10.844  4845  4845 I flutter : itineraire local 5 points : 340 ms
+12-27 16:14:11.024  4845  4845 I flutter : itineraire local 5 points : 431 ms
+12-27 16:14:11.094  4845  4845 I flutter : itineraire local 5 points : 283 ms
+12-27 16:14:11.188  4845  4845 I flutter : itineraire local 5 points : 342 ms
+12-27 16:14:11.275  4845  4845 I flutter : itineraire local 5 points : 248 ms
+12-27 16:14:11.409  4845  4845 I flutter : itineraire local 5 points : 220 ms
+12-27 16:14:11.540  4845  4845 I flutter : itineraire local 5 points : 444 ms
+12-27 16:14:11.642  4845  4845 I flutter : itineraire local 5 points : 366 ms
+12-27 16:14:11.834  4845  4845 I flutter : itineraire local 5 points : 424 ms
+12-27 16:14:11.952  4845  4845 I flutter : itineraire local 5 points : 410 ms
+12-27 16:14:12.155  4845  4845 I flutter : itineraire local 5 points : 319 ms
+12-27 16:14:12.157  4845  4845 I flutter : itineraire local 5 points : 513 ms
+12-27 16:14:12.447  4845  4845 I flutter : itineraire local 5 points : 290 ms
+12-27 16:14:12.471  4845  4845 I flutter : itineraire local 5 points : 517 ms
+12-27 16:14:12.736  4845  4845 I flutter : itineraire local 5 points : 286 ms
+12-27 16:14:12.737  4845  4845 I flutter : itineraire local 5 points : 576 ms
+12-27 16:14:12.962  4845  4845 I flutter : itineraire local 5 points : 224 ms
+12-27 16:14:13.075  4845  4845 I flutter : itineraire local 5 points : 602 ms
+12-27 16:14:13.172  4845  4845 I flutter : itineraire local 5 points : 433 ms
+12-27 16:14:13.245  4845  4845 I flutter : itineraire local 5 points : 281 ms
+12-27 16:14:13.334  4845  4845 I flutter : itineraire local 5 points : 257 ms
+12-27 16:14:13.466  4845  4845 I flutter : itineraire local 5 points : 219 ms
+12-27 16:14:13.515  4845  4845 I flutter : itineraire local 5 points : 341 ms
+12-27 16:14:13.674  4845  4845 I flutter : itineraire local 5 points : 339 ms
+12-27 16:14:13.765  4845  4845 I flutter : itineraire local 5 points : 298 ms
+12-27 16:14:13.920  4845  4845 I flutter : itineraire local 5 points : 403 ms
+12-27 16:14:14.077  4845  4845 I flutter : itineraire local 5 points : 401 ms
+12-27 16:14:14.130  4845  4845 I flutter : itineraire local 5 points : 362 ms
+12-27 16:14:14.306  4845  4845 I flutter : itineraire local 5 points : 384 ms
+12-27 16:14:14.432  4845  4845 I flutter : itineraire local 5 points : 352 ms
+12-27 16:14:14.453  4845  4845 I flutter : itineraire local 5 points : 321 ms
+12-27 16:14:14.476  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:14.687  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:14.760  4845  4845 I flutter : itineraire local 5 points : 326 ms
+12-27 16:14:14.891  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:14.917  4845  4845 I flutter : itineraire local 5 points : 155 ms
+12-27 16:14:15.076  4845  4845 I flutter : itineraire local 5 points : 156 ms
+12-27 16:14:15.134  4845  4845 I flutter : itineraire local 5 points : 826 ms
+12-27 16:14:15.617  4845  4845 I flutter : itineraire local 5 points : 466 ms
+12-27 16:14:15.968  4845  4845 I flutter : itineraire local 5 points : 349 ms
+12-27 16:14:16.070  4845  4845 I flutter : itineraire local 5 points : 100 ms
+12-27 16:14:17.629  4845  4845 I flutter : itineraire local 2 points : 156 ms
+12-27 16:14:17.861  4845  4845 I flutter : itineraire local 2 points : 387 ms
+12-27 16:14:17.952  4845  4845 I flutter : itineraire local 2 points : 478 ms
+12-27 16:14:18.278  4845  4845 I flutter : itineraire local 2 points : 805 ms
+12-27 16:14:18.564  4845  4845 I flutter : itineraire local 2 points : 1090 ms
+12-27 16:14:18.611  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:18.712  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:18.921  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:19.131  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:19.373  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:19.426  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:19.610  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:19.808  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:23.771  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:24.174  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:24.227  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:24.436  4845  4845 I flutter : itineraire local 2 points : 388 ms
+12-27 16:14:24.456  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:24.789  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:24.882  4845  4845 I flutter : itineraire local 2 points : 834 ms
+12-27 16:14:25.051  4845  4845 I flutter : itineraire local 2 points : 1003 ms
+12-27 16:14:25.121  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:25.248  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:25.584  4845  4845 I flutter : itineraire local 2 points : 531 ms
+12-27 16:14:25.588  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:25.656  4845  4845 I flutter : itineraire local 2 points : 603 ms
+12-27 16:14:25.679  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:25.747  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:25.834  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:25.908  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:25.954  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:26.045  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:26.049  4845  4845 I flutter : itineraire local 2 points : 392 ms
+12-27 16:14:26.106  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:26.228  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:26.298  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:26.374  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:26.447  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:26.462  4845  4845 I flutter : itineraire local 2 points : 805 ms
+12-27 16:14:26.513  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:26.590  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:26.666  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:26.852  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:27.059  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:27.225  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:27.407  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:27.589  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:27.756  4845  4875 E flutter : [ERROR:flutter/impeller/entity/contents/text_contents.cc(168)] Impeller validation: Could not find font in the atlas.
+12-27 16:14:37.262  6841  6841 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:14:37.266  6841  6841 I AndroidRuntime: Using default boot image
+12-27 16:14:37.266  6841  6841 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:14:37.359  6841  6841 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:14:38.450  6841  6841 D AndroidRuntime: Shutting down VM
+12-27 16:14:41.465  6879  6879 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:14:41.469  6879  6879 I AndroidRuntime: Using default boot image
+12-27 16:14:41.469  6879  6879 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:14:41.571  6879  6879 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:14:42.657  6879  6879 D AndroidRuntime: Shutting down VM
+12-27 16:14:43.847  4845  4845 I flutter : itineraire local 5 points : 316 ms
+12-27 16:14:43.946  4845  4845 I flutter : itineraire local 5 points : 415 ms
+12-27 16:14:44.069  4845  4845 I flutter : itineraire local 5 points : 221 ms
+12-27 16:14:44.088  4845  4845 I flutter : itineraire local 5 points : 558 ms
+12-27 16:14:44.202  4845  4845 I flutter : itineraire local 5 points : 131 ms
+12-27 16:14:44.344  4845  4845 I flutter : itineraire local 5 points : 396 ms
+12-27 16:14:44.472  4845  4845 I flutter : itineraire local 5 points : 382 ms
+12-27 16:14:44.590  4845  4845 I flutter : itineraire local 5 points : 386 ms
+12-27 16:14:44.660  4845  4845 I flutter : itineraire local 5 points : 314 ms
+12-27 16:14:44.746  4845  4845 I flutter : itineraire local 5 points : 272 ms
+12-27 16:14:44.836  4845  4845 I flutter : itineraire local 5 points : 245 ms
+12-27 16:14:44.908  4845  4845 I flutter : itineraire local 5 points : 246 ms
+12-27 16:14:45.072  4845  4845 I flutter : itineraire local 5 points : 234 ms
+12-27 16:14:45.074  4845  4845 I flutter : itineraire local 5 points : 326 ms
+12-27 16:14:45.400  4845  4845 I flutter : itineraire local 5 points : 491 ms
+12-27 16:14:45.738  4845  4845 I flutter : itineraire local 5 points : 662 ms
+12-27 16:14:46.243  4845  4845 I flutter : itineraire local 5 points : 841 ms
+12-27 16:14:46.528  4845  4845 I flutter : itineraire local 5 points : 787 ms
+12-27 16:14:46.595  4845  4845 I flutter : itineraire local 5 points : 349 ms
+12-27 16:14:46.745  4845  4845 I flutter : itineraire local 5 points : 215 ms
+12-27 16:14:46.815  4845  4845 I flutter : itineraire local 5 points : 219 ms
+12-27 16:14:46.860  4845  4845 I flutter : itineraire local 5 points : 114 ms
+12-27 16:14:47.161  4845  4845 I flutter : itineraire local 5 points : 299 ms
+12-27 16:14:47.215  4845  4845 I flutter : itineraire local 5 points : 397 ms
+12-27 16:14:47.345  4845  4845 I flutter : itineraire local 5 points : 182 ms
+12-27 16:14:47.417  4845  4845 I flutter : itineraire local 5 points : 200 ms
+12-27 16:14:47.613  4845  4845 I flutter : itineraire local 5 points : 266 ms
+12-27 16:14:47.756  4845  4845 I flutter : itineraire local 5 points : 337 ms
+12-27 16:14:47.955  4845  4845 I flutter : itineraire local 5 points : 339 ms
+12-27 16:14:47.964  4845  4845 I flutter : itineraire local 5 points : 206 ms
+12-27 16:14:48.206  4845  4845 I flutter : itineraire local 5 points : 249 ms
+12-27 16:14:48.238  4845  4845 I flutter : itineraire local 5 points : 272 ms
+12-27 16:14:48.323  4845  4845 I flutter : itineraire local 5 points : 115 ms
+12-27 16:14:48.372  4845  4845 I flutter : itineraire local 5 points : 132 ms
+12-27 16:14:48.541  4845  4845 I flutter : itineraire local 5 points : 167 ms
+12-27 16:14:48.697  4845  4845 I flutter : itineraire local 5 points : 372 ms
+12-27 16:14:49.050  4845  4845 I flutter : itineraire local 5 points : 350 ms
+12-27 16:14:49.285  4845  4845 I flutter : itineraire local 5 points : 232 ms
+12-27 16:14:50.548  4845  4845 I flutter : itineraire local 2 points : 198 ms
+12-27 16:14:50.743  4845  4845 I flutter : itineraire local 2 points : 393 ms
+12-27 16:14:50.864  4845  4845 I flutter : itineraire local 2 points : 515 ms
+12-27 16:14:51.033  4845  4845 I flutter : itineraire local 2 points : 684 ms
+12-27 16:14:51.274  4845  4845 I flutter : itineraire local 2 points : 924 ms
+12-27 16:14:53.906  6925  6925 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:14:53.910  6925  6925 I AndroidRuntime: Using default boot image
+12-27 16:14:53.910  6925  6925 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:14:54.008  6925  6925 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:14:55.066  6925  6925 D AndroidRuntime: Shutting down VM
+12-27 16:14:56.075  4845  4845 I flutter : itineraire local 2 points : 136 ms
+12-27 16:14:59.555  7041  7041 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:14:59.563  7041  7041 I AndroidRuntime: Using default boot image
+12-27 16:14:59.563  7041  7041 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:14:59.705  7041  7041 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:15:00.869  7041  7041 D AndroidRuntime: Shutting down VM
+12-27 16:15:02.857  7078  7078 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:15:02.861  7078  7078 I AndroidRuntime: Using default boot image
+12-27 16:15:02.861  7078  7078 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:15:02.953  7078  7078 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:15:03.999  7078  7078 D AndroidRuntime: Shutting down VM
+12-27 16:15:06.493  7104  7104 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:15:06.497  7104  7104 I AndroidRuntime: Using default boot image
+12-27 16:15:06.497  7104  7104 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:15:06.586  7104  7104 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:15:07.669  7104  7104 D AndroidRuntime: Shutting down VM
+12-27 16:15:08.837  4845  4845 I flutter : itineraire local 5 points : 298 ms
+12-27 16:15:08.888  4845  4845 I flutter : itineraire local 5 points : 349 ms
+12-27 16:15:09.115  4845  4845 I flutter : itineraire local 5 points : 277 ms
+12-27 16:15:09.248  4845  4845 I flutter : itineraire local 5 points : 710 ms
+12-27 16:15:09.484  4845  4845 I flutter : itineraire local 5 points : 234 ms
+12-27 16:15:09.614  4845  4845 I flutter : itineraire local 5 points : 478 ms
+12-27 16:15:09.931  4845  4845 I flutter : itineraire local 5 points : 446 ms
+12-27 16:15:10.783  4845  4845 I flutter : itineraire local 5 points : 850 ms
+12-27 16:15:11.083  4845  4845 I flutter : itineraire local 5 points : 298 ms
+12-27 16:15:18.189  7159  7159 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:15:18.194  7159  7159 I AndroidRuntime: Using default boot image
+12-27 16:15:18.194  7159  7159 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:15:18.296  7159  7159 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:15:19.379  7159  7159 D AndroidRuntime: Shutting down VM
+12-27 16:15:21.355  7188  7188 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:15:21.359  7188  7188 I AndroidRuntime: Using default boot image
+12-27 16:15:21.359  7188  7188 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:15:21.452  7188  7188 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:15:22.498  7188  7188 D AndroidRuntime: Shutting down VM
+12-27 16:15:24.965  7215  7215 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:15:24.969  7215  7215 I AndroidRuntime: Using default boot image
+12-27 16:15:24.969  7215  7215 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:15:25.062  7215  7215 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:15:26.105  7215  7215 D AndroidRuntime: Shutting down VM
+12-27 16:15:27.177  4845  4845 I flutter : itineraire local 5 points : 205 ms
+12-27 16:15:27.272  4845  4845 I flutter : itineraire local 5 points : 300 ms
+12-27 16:15:27.304  4845  4845 I flutter : itineraire local 5 points : 333 ms
+12-27 16:15:27.319  4845  4845 I flutter : itineraire local 5 points : 140 ms
+12-27 16:15:27.353  4845  4845 I flutter : itineraire local 5 points : 80 ms
+12-27 16:15:27.384  4845  4845 I flutter : itineraire local 5 points : 79 ms
+12-27 16:15:27.411  4845  4845 I flutter : itineraire local 5 points : 91 ms
+12-27 16:15:27.440  4845  4845 I flutter : itineraire local 5 points : 86 ms
+12-27 16:15:27.603  4845  4845 I flutter : itineraire local 5 points : 218 ms
+12-27 16:15:27.785  4845  4845 I flutter : itineraire local 5 points : 372 ms
+12-27 16:15:27.967  4845  4845 I flutter : itineraire local en echec : PlatformException(route, target island detected for section 2, null, null)
+12-27 16:15:28.149  4845  4845 I flutter : itineraire local en echec : PlatformException(route, target island detected for section 0, null, null)
+12-27 16:15:28.306  4845  4845 I flutter : itineraire local 5 points : 519 ms
+12-27 16:15:28.516  4845  4845 I flutter : itineraire local 5 points : 366 ms
+12-27 16:15:28.733  4845  4845 I flutter : itineraire local 5 points : 216 ms
+12-27 16:15:28.831  4845  4845 I flutter : itineraire local 5 points : 524 ms
+12-27 16:15:28.874  4845  4845 I flutter : itineraire local 5 points : 139 ms
+12-27 16:15:29.051  4845  4845 I flutter : itineraire local 5 points : 218 ms
+12-27 16:15:29.245  4845  4845 I flutter : itineraire local 5 points : 371 ms
+12-27 16:15:29.342  4845  4845 I flutter : itineraire local 5 points : 289 ms
+12-27 16:15:29.586  4845  4845 I flutter : itineraire local 5 points : 243 ms
+12-27 16:15:29.616  4845  4845 I flutter : itineraire local 5 points : 369 ms
+12-27 16:15:29.733  4845  4845 I flutter : itineraire local 5 points : 146 ms
+12-27 16:15:29.858  4845  4845 I flutter : itineraire local 5 points : 122 ms
+12-27 16:15:29.867  4845  4845 I flutter : itineraire local 5 points : 250 ms
+12-27 16:15:29.997  4845  4845 I flutter : itineraire local 5 points : 137 ms
+12-27 16:15:30.010  4845  4845 I flutter : itineraire local 5 points : 141 ms
+12-27 16:15:30.046  4845  4845 I flutter : itineraire local 5 points : 35 ms
+12-27 16:15:30.061  4845  4845 I flutter : itineraire local 5 points : 63 ms
+12-27 16:15:30.085  4845  4845 I flutter : itineraire local 5 points : 38 ms
+12-27 16:15:30.123  4845  4845 I flutter : itineraire local 5 points : 62 ms
+12-27 16:15:30.273  4845  4845 I flutter : itineraire local 5 points : 148 ms
+12-27 16:15:30.352  4845  4845 I flutter : itineraire local 5 points : 78 ms
+12-27 16:15:30.576  4845  4845 I flutter : itineraire local 5 points : 221 ms
+12-27 16:15:36.604  7255  7255 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:15:36.609  7255  7255 I AndroidRuntime: Using default boot image
+12-27 16:15:36.609  7255  7255 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:15:36.705  7255  7255 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:15:37.767  7255  7255 D AndroidRuntime: Shutting down VM
+12-27 16:15:39.763  7282  7282 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:15:39.767  7282  7282 I AndroidRuntime: Using default boot image
+12-27 16:15:39.767  7282  7282 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:15:39.856  7282  7282 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:15:40.955  7282  7282 D AndroidRuntime: Shutting down VM
+12-27 16:15:43.435  7309  7309 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:15:43.439  7309  7309 I AndroidRuntime: Using default boot image
+12-27 16:15:43.439  7309  7309 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:15:43.531  7309  7309 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:15:44.686  7309  7309 D AndroidRuntime: Shutting down VM
+12-27 16:15:45.818  4845  4845 I flutter : itineraire local 5 points : 257 ms
+12-27 16:15:45.829  4845  4845 I flutter : itineraire local 5 points : 269 ms
+12-27 16:15:45.878  4845  4845 I flutter : itineraire local 5 points : 59 ms
+12-27 16:15:45.903  4845  4845 I flutter : itineraire local 5 points : 343 ms
+12-27 16:15:45.930  4845  4845 I flutter : itineraire local 5 points : 100 ms
+12-27 16:15:45.933  4845  4845 I flutter : itineraire local 5 points : 55 ms
+12-27 16:15:46.035  4845  4845 I flutter : itineraire local 5 points : 131 ms
+12-27 16:15:46.075  4845  4845 I flutter : itineraire local 5 points : 144 ms
+12-27 16:15:46.120  4845  4845 I flutter : itineraire local 5 points : 84 ms
+12-27 16:15:46.170  4845  4845 I flutter : itineraire local 5 points : 236 ms
+12-27 16:15:46.281  4845  4845 I flutter : itineraire local 5 points : 205 ms
+12-27 16:15:46.314  4845  4845 I flutter : itineraire local 5 points : 193 ms
+12-27 16:15:46.322  4845  4845 I flutter : itineraire local 5 points : 151 ms
+12-27 16:15:46.377  4845  4845 I flutter : itineraire local 5 points : 63 ms
+12-27 16:15:46.409  4845  4845 I flutter : itineraire local 5 points : 127 ms
+12-27 16:15:46.430  4845  4845 I flutter : itineraire local 5 points : 106 ms
+12-27 16:15:46.470  4845  4845 I flutter : itineraire local 5 points : 92 ms
+12-27 16:15:46.629  4845  4845 I flutter : itineraire local 5 points : 199 ms
+12-27 16:15:46.639  4845  4845 I flutter : itineraire local 5 points : 229 ms
+12-27 16:15:46.710  4845  4845 I flutter : itineraire local 5 points : 238 ms
+12-27 16:15:46.749  4845  4845 I flutter : itineraire local 5 points : 119 ms
+12-27 16:15:46.766  4845  4845 I flutter : itineraire local en echec : PlatformException(route, target island detected for section 2, null, null)
+12-27 16:15:46.825  4845  4845 I flutter : itineraire local 5 points : 76 ms
+12-27 16:15:46.891  4845  4845 I flutter : itineraire local 5 points : 180 ms
+12-27 16:15:46.914  4845  4845 I flutter : itineraire local 5 points : 148 ms
+12-27 16:15:46.980  4845  4845 I flutter : itineraire local 5 points : 88 ms
+12-27 16:15:46.983  4845  4845 I flutter : itineraire local 5 points : 156 ms
+12-27 16:15:47.023  4845  4845 I flutter : itineraire local 5 points : 108 ms
+12-27 16:15:47.133  4845  4845 I flutter : itineraire local 5 points : 149 ms
+12-27 16:15:47.171  4845  4845 I flutter : itineraire local 5 points : 190 ms
+12-27 16:15:47.196  4845  4845 I flutter : itineraire local 5 points : 172 ms
+12-27 16:15:47.226  4845  4845 I flutter : itineraire local 5 points : 92 ms
+12-27 16:15:47.269  4845  4845 I flutter : itineraire local 5 points : 96 ms
+12-27 16:15:47.310  4845  4845 I flutter : itineraire local 5 points : 114 ms
+12-27 16:15:47.357  4845  4845 I flutter : itineraire local 5 points : 131 ms
+12-27 16:15:47.361  4845  4845 I flutter : itineraire local 5 points : 91 ms
+12-27 16:15:47.413  4845  4845 I flutter : itineraire local 5 points : 55 ms
+12-27 16:15:47.418  4845  4845 I flutter : itineraire local 5 points : 106 ms
+12-27 16:15:47.545  4845  4845 I flutter : itineraire local 5 points : 131 ms
+12-27 16:15:47.573  4845  4845 I flutter : itineraire local 5 points : 211 ms
+12-27 16:15:47.666  4845  4845 I flutter : itineraire local 5 points : 247 ms
+12-27 16:15:47.706  4845  4845 I flutter : itineraire local 5 points : 160 ms
+12-27 16:15:47.723  4845  4845 I flutter : itineraire local 5 points : 150 ms
+12-27 16:15:47.735  4845  4845 I flutter : itineraire local 5 points : 68 ms
+12-27 16:15:47.771  4845  4845 I flutter : itineraire local 5 points : 63 ms
+12-27 16:15:47.780  4845  4845 I flutter : itineraire local 5 points : 55 ms
+12-27 16:15:47.837  4845  4845 I flutter : itineraire local 5 points : 66 ms
+12-27 16:15:47.839  4845  4845 I flutter : itineraire local 5 points : 104 ms
+12-27 16:15:48.014  4845  4845 I flutter : itineraire local 5 points : 234 ms
+12-27 16:15:48.172  4845  4845 I flutter : itineraire local 5 points : 156 ms
+12-27 16:15:55.178  7342  7342 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:15:55.184  7342  7342 I AndroidRuntime: Using default boot image
+12-27 16:15:55.184  7342  7342 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:15:55.284  7342  7342 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:15:56.339  7342  7342 D AndroidRuntime: Shutting down VM
+12-27 16:16:00.806  7374  7374 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:16:00.810  7374  7374 I AndroidRuntime: Using default boot image
+12-27 16:16:00.810  7374  7374 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:16:00.907  7374  7374 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:16:02.008  7374  7374 D AndroidRuntime: Shutting down VM
+12-27 16:16:04.988  7401  7401 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:16:04.992  7401  7401 I AndroidRuntime: Using default boot image
+12-27 16:16:04.992  7401  7401 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:16:05.082  7401  7401 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:16:06.140  7401  7401 D AndroidRuntime: Shutting down VM
+12-27 16:16:07.030   517   905 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"flutter-vd#4": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#4,0", 1080 x 1109, modeId 6, renderFrameRate 60.0, defaultModeId 6, supportedModes [{id=6, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=467826351 displayWidth=1080 displayHeight=1109 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:16:07.031   517   905 I LogicalDisplayMapper: Adding new display: 6: DisplayInfo{"flutter-vd#4", displayId 6, displayGroupId 0, FLAG_PRIVATE, real 1080 x 1109, largest app 1080 x 1109, smallest app 1080 x 1109, appVsyncOff 0, presDeadline 16666666, mode 660.0, defaultMode 6, modes [{id=6, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:fr.contu.ventoux_ride,10192,flutter-vd#4,0", app 1080 x 1109, density 420 (420.0 x 420.0) dpi, layerStack 6, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner fr.contu.ventoux_ride (uid 10192), removeMode 1, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}
+12-27 16:16:07.064   517   535 I DisplayDevice: [6] Layerstack set to 6 for virtual:fr.contu.ventoux_ride,10192,flutter-vd#4,0
+12-27 16:16:07.184   517  2489 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"flutter-vd#3": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#3,0", 1080 x 1109, modeId 5, renderFrameRate 60.0, defaultModeId 5, supportedModes [{id=5, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=467826351 displayWidth=1080 displayHeight=1109 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:16:07.250  4845  7430 I Mbgl-EGLConfigChooser: In emulator: false
+12-27 16:16:16.604  7449  7449 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:16:16.608  7449  7449 I AndroidRuntime: Using default boot image
+12-27 16:16:16.608  7449  7449 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:16:16.709  7449  7449 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:16:17.813  7449  7449 D AndroidRuntime: Shutting down VM
+12-27 16:16:20.844  7479  7479 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:16:20.848  7479  7479 I AndroidRuntime: Using default boot image
+12-27 16:16:20.848  7479  7479 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:16:20.938  7479  7479 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:16:22.067  7479  7479 D AndroidRuntime: Shutting down VM
+12-27 16:16:23.038   517   589 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"flutter-vd#5": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#5,0", 1080 x 1109, modeId 7, renderFrameRate 60.0, defaultModeId 7, supportedModes [{id=7, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=467826351 displayWidth=1080 displayHeight=1109 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:16:23.039   517   589 I LogicalDisplayMapper: Adding new display: 7: DisplayInfo{"flutter-vd#5", displayId 7, displayGroupId 0, FLAG_PRIVATE, real 1080 x 1109, largest app 1080 x 1109, smallest app 1080 x 1109, appVsyncOff 0, presDeadline 16666666, mode 760.0, defaultMode 7, modes [{id=7, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:fr.contu.ventoux_ride,10192,flutter-vd#5,0", app 1080 x 1109, density 420 (420.0 x 420.0) dpi, layerStack 7, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner fr.contu.ventoux_ride (uid 10192), removeMode 1, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}
+12-27 16:16:23.099   517   535 I DisplayDevice: [7] Layerstack set to 7 for virtual:fr.contu.ventoux_ride,10192,flutter-vd#5,0
+12-27 16:16:23.175   517   530 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"flutter-vd#4": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#4,0", 1080 x 1109, modeId 6, renderFrameRate 60.0, defaultModeId 6, supportedModes [{id=6, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=467826351 displayWidth=1080 displayHeight=1109 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:16:23.215  4845  7504 I Mbgl-EGLConfigChooser: In emulator: false
+12-27 16:16:23.839  4845  7526 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:16:23.850  4845  7525 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:16:23.850  4845  7524 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:16:23.851  4845  7523 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:16:23.851  4845  7522 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:16:23.851  4845  7529 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:16:23.851  4845  7528 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:16:23.851  4845  7527 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:16:28.824  4845  7521 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:16:28.830  4845  7133 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:16:28.831  4845  7135 W Mbgl-HttpRequest: Request failed due to a permanent error: Canceled 
+12-27 16:16:32.853  7603  7603 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:16:32.858  7603  7603 I AndroidRuntime: Using default boot image
+12-27 16:16:32.858  7603  7603 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:16:32.953  7603  7603 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:16:34.009  7603  7603 D AndroidRuntime: Shutting down VM
+12-27 16:16:36.997  7633  7633 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:16:37.001  7633  7633 I AndroidRuntime: Using default boot image
+12-27 16:16:37.001  7633  7633 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:16:37.093  7633  7633 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:16:38.139  7633  7633 D AndroidRuntime: Shutting down VM
+12-27 16:16:39.030   517  2428 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"flutter-vd#6": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#6,0", 1080 x 1109, modeId 8, renderFrameRate 60.0, defaultModeId 8, supportedModes [{id=8, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=467826351 displayWidth=1080 displayHeight=1109 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:16:39.032   517  2428 I LogicalDisplayMapper: Adding new display: 8: DisplayInfo{"flutter-vd#6", displayId 8, displayGroupId 0, FLAG_PRIVATE, real 1080 x 1109, largest app 1080 x 1109, smallest app 1080 x 1109, appVsyncOff 0, presDeadline 16666666, mode 860.0, defaultMode 8, modes [{id=8, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:fr.contu.ventoux_ride,10192,flutter-vd#6,0", app 1080 x 1109, density 420 (420.0 x 420.0) dpi, layerStack 8, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner fr.contu.ventoux_ride (uid 10192), removeMode 1, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}
+12-27 16:16:39.034   517   538 I DisplayDevice: [8] Layerstack set to 8 for virtual:fr.contu.ventoux_ride,10192,flutter-vd#6,0
+12-27 16:16:39.123   517  2248 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"flutter-vd#5": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#5,0", 1080 x 1109, modeId 7, renderFrameRate 60.0, defaultModeId 7, supportedModes [{id=7, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=467826351 displayWidth=1080 displayHeight=1109 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:16:39.132  4845  7662 I Mbgl-EGLConfigChooser: In emulator: false
+12-27 16:16:43.112  7675  7675 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:16:43.116  7675  7675 I AndroidRuntime: Using default boot image
+12-27 16:16:43.116  7675  7675 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:16:43.205  7675  7675 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:16:44.277  7675  7675 D AndroidRuntime: Shutting down VM
+12-27 16:16:47.260  7705  7705 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:16:47.264  7705  7705 I AndroidRuntime: Using default boot image
+12-27 16:16:47.264  7705  7705 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:16:47.354  7705  7705 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:16:48.429  7705  7705 D AndroidRuntime: Shutting down VM
+12-27 16:16:55.104  7744  7744 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:16:55.109  7744  7744 I AndroidRuntime: Using default boot image
+12-27 16:16:55.109  7744  7744 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:16:55.208  7744  7744 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:16:56.265  7744  7744 D AndroidRuntime: Shutting down VM
+12-27 16:17:00.126   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:00.126   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:00.143   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:00.143   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:00.169   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:00.169   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:00.190   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:00.190   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:01.303  7908  7908 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:17:01.307  7908  7908 I AndroidRuntime: Using default boot image
+12-27 16:17:01.307  7908  7908 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:17:01.447  7908  7908 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:17:01.481   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:01.481   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:01.494   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:01.494   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:02.506   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:02.506   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:02.511  7908  7908 D AndroidRuntime: Shutting down VM
+12-27 16:17:02.532   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:02.532   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:03.501  7947  7947 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:17:03.515  7947  7947 I AndroidRuntime: Using default boot image
+12-27 16:17:03.515  7947  7947 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:17:03.664  7947  7947 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:17:03.689   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:03.689   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:04.699  7947  7947 D AndroidRuntime: Shutting down VM
+12-27 16:17:04.725   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:04.725   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:04.742   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:04.742   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:07.231  8000  8000 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:17:07.236  8000  8000 I AndroidRuntime: Using default boot image
+12-27 16:17:07.236  8000  8000 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:17:07.608  8000  8000 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:17:07.642   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:07.642   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:07.658   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:07.658   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:08.652  8000  8000 D AndroidRuntime: Shutting down VM
+12-27 16:17:08.675   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:08.675   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:08.718   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:08.718   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:12.723  8033  8033 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:17:12.726  8033  8033 I AndroidRuntime: Using default boot image
+12-27 16:17:12.726  8033  8033 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:17:12.814  8033  8033 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:17:12.846   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:12.846   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:12.863   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:12.863   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:13.851  8033  8033 D AndroidRuntime: Shutting down VM
+12-27 16:17:13.874   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:13.874   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:13.892   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:13.892   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:14.815   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:14.815   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:14.968   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -19
+12-27 16:17:14.969   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:17:14.991   517   537 I DisplayDeviceRepository: Display device changed: DisplayDeviceInfo{"flutter-vd#6": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#6,0", 1080 x 1109, modeId 8, renderFrameRate 60.0, defaultModeId 8, supportedModes [{id=8, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=467826351 displayWidth=1080 displayHeight=1109 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:17:14.993   517   537 I DisplayDeviceRepository: Display device changed state: "flutter-vd#6", OFF
+12-27 16:17:14.996   517   538 I DisplayDevice: [8] Layerstack set to -1 for virtual:fr.contu.ventoux_ride,10192,flutter-vd#6,0
+12-27 16:17:14.997   517  2423 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"flutter-vd#6": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#6,0", 1080 x 1109, modeId 8, renderFrameRate 60.0, defaultModeId 8, supportedModes [{id=8, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state OFF, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=467826351 displayWidth=1080 displayHeight=1109 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:17:15.000   517  1705 I DisplayDeviceRepository: Display device added: DisplayDeviceInfo{"flutter-vd#6": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#6,0", 1080 x 1109, modeId 9, renderFrameRate 60.0, defaultModeId 9, supportedModes [{id=9, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=467826351 displayWidth=1080 displayHeight=1109 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:17:15.001   517  1705 I LogicalDisplayMapper: Adding new display: 9: DisplayInfo{"flutter-vd#6", displayId 9, displayGroupId 0, FLAG_PRIVATE, real 1080 x 1109, largest app 1080 x 1109, smallest app 1080 x 1109, appVsyncOff 0, presDeadline 16666666, mode 960.0, defaultMode 9, modes [{id=9, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities null, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState UNKNOWN, type VIRTUAL, uniqueId "virtual:fr.contu.ventoux_ride,10192,flutter-vd#6,0", app 1080 x 1109, density 420 (420.0 x 420.0) dpi, layerStack 9, colorMode 0, supportedColorModes [0], deviceProductInfo null, owner fr.contu.ventoux_ride (uid 10192), removeMode 1, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}
+12-27 16:17:15.006   517   535 I DisplayDevice: [9] Layerstack set to 9 for virtual:fr.contu.ventoux_ride,10192,flutter-vd#6,0
+12-27 16:17:15.184  4845  8059 I Mbgl-EGLConfigChooser: In emulator: false
+12-27 16:17:15.233   517   537 I DisplayDeviceRepository: Display device changed: DisplayDeviceInfo{"flutter-vd#6": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#6,0", 1080 x 1009, modeId 10, renderFrameRate 60.0, defaultModeId 10, supportedModes [{id=10, width=1080, height=1009, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=760305837 displayWidth=1080 displayHeight=1009 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:17:16.467   517   537 I DisplayDeviceRepository: Display device changed: DisplayDeviceInfo{"flutter-vd#6": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#6,0", 1080 x 1109, modeId 11, renderFrameRate 60.0, defaultModeId 11, supportedModes [{id=11, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=467826351 displayWidth=1080 displayHeight=1109 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:17:16.987   830   872 V WindowManagerShell: onTransitionReady android.os.BinderProxy@d0c08ec: {id=11 t=CHANGE f=0x0 trk=0 r=[9@Point(0, 0)] c=[{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW leash=Surface(name=WindowToken{1d11d79 type=2030 android.os.BinderProxy@cc5a42f})/@0x881b74a sb=Rect(0, 0 - 1080, 1009) eb=Rect(0, 0 - 1080, 1109) d=9},{WCT{android.window.IWindowContainerToken$Stub$Proxy@8abfe16} m=CHANGE f=IS_DISPLAY leash=Surface(name=Display 9 name="flutter-vd#6")/@0x24fc6bb sb=Rect(0, 0 - 1080, 1009) eb=Rect(0, 0 - 1080, 1109) d=9 snapshot=Surface(name=transition snapshot: Display{#9 state=ON size=1080x1109 ROTATION_0})/@0xa26c7d8}]}
+12-27 16:17:16.987   830   872 V WindowManagerShell: start default transition animation, info = {id=11 t=CHANGE f=0x0 trk=0 r=[9@Point(0, 0)] c=[{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW leash=Surface(name=WindowToken{1d11d79 type=2030 android.os.BinderProxy@cc5a42f})/@0x881b74a sb=Rect(0, 0 - 1080, 1009) eb=Rect(0, 0 - 1080, 1109) d=9},{WCT{android.window.IWindowContainerToken$Stub$Proxy@8abfe16} m=CHANGE f=IS_DISPLAY leash=Surface(name=Display 9 name="flutter-vd#6")/@0x24fc6bb sb=Rect(0, 0 - 1080, 1009) eb=Rect(0, 0 - 1080, 1109) d=9 snapshot=Surface(name=transition snapshot: Display{#9 state=ON size=1080x1109 ROTATION_0})/@0xa26c7d8}]}
+12-27 16:17:17.001   517   534 V WindowManager:     info={id=11 t=CHANGE f=0x0 trk=0 r=[9@Point(0, 0)] c=[{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW leash=Surface(name=WindowToken{1d11d79 type=2030 android.os.BinderProxy@cc5a42f})/@0x90b502a sb=Rect(0, 0 - 1080, 1009) eb=Rect(0, 0 - 1080, 1109) d=9},{WCT{RemoteToken{64d3bb8 Display{#9 state=ON size=1080x1109 ROTATION_0}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=Display 9 name="flutter-vd#6")/@0x14a900d sb=Rect(0, 0 - 1080, 1009) eb=Rect(0, 0 - 1080, 1109) d=9}]}
+12-27 16:17:25.286  8077  8077 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:17:25.291  8077  8077 I AndroidRuntime: Using default boot image
+12-27 16:17:25.291  8077  8077 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:17:25.383  8077  8077 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:17:26.458  8077  8077 D AndroidRuntime: Shutting down VM
+12-27 16:17:44.076  8161  8161 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:17:44.080  8161  8161 I AndroidRuntime: Using default boot image
+12-27 16:17:44.080  8161  8161 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:17:44.170  8161  8161 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:17:45.251  8161  8161 D AndroidRuntime: Shutting down VM
+12-27 16:17:49.174  8192  8192 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:17:49.178  8192  8192 I AndroidRuntime: Using default boot image
+12-27 16:17:49.178  8192  8192 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:17:49.274  8192  8192 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:17:50.380  8192  8192 D AndroidRuntime: Shutting down VM
+12-27 16:17:55.525  8235  8235 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:17:55.530  8235  8235 I AndroidRuntime: Using default boot image
+12-27 16:17:55.530  8235  8235 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:17:55.629  8235  8235 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:17:56.706  8235  8235 D AndroidRuntime: Shutting down VM
+12-27 16:18:01.863  8270  8270 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 16:18:01.868  8270  8270 I AndroidRuntime: Using default boot image
+12-27 16:18:01.868  8270  8270 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:18:01.965  8270  8270 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 16:18:03.029  8270  8270 D AndroidRuntime: Shutting down VM
+12-27 16:18:09.367   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -2147483646
+12-27 16:18:09.367   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:18:09.378   398   398 E CompositionEngine: ANativeWindow::dequeueBuffer failed for display [flutter-vd#6] with error: -2147483646
+12-27 16:18:09.378   398   398 W CompositionEngine: Dequeuing buffer for display [flutter-vd#6] failed, bailing out of client composition for this frame
+12-27 16:18:09.490   517   537 I DisplayDeviceRepository: Display device removed: DisplayDeviceInfo{"flutter-vd#6": uniqueId="virtual:fr.contu.ventoux_ride,10192,flutter-vd#6,0", 1080 x 1109, modeId 11, renderFrameRate 60.0, defaultModeId 11, supportedModes [{id=11, width=1080, height=1109, fps=60.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], colorMode 0, supportedColorModes [0], hdrCapabilities null, allmSupported false, gameContentTypeSupported false, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, deviceProductInfo null, state ON, committedState UNKNOWN, owner fr.contu.ventoux_ride (uid 10192), frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 0.0, brightnessDefault 0.0, hdrSdrRatio NaN, FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY, installOrientation 0, displayShape DisplayShape{ spec=467826351 displayWidth=1080 displayHeight=1109 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+12-27 16:18:11.864  8326  8349 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(105)] Using the Impeller rendering backend (OpenGLES).
+12-27 16:18:11.963  8326  8348 W FlutterJNI: FlutterJNI.loadLibrary called more than once
+12-27 16:18:11.964  8326  8346 W FlutterJNI: FlutterJNI.prefetchDefaultFontManager called more than once
+12-27 16:18:11.964  8326  8326 W FlutterJNI: FlutterJNI.init called more than once
+12-27 16:18:12.095  8326  8326 D FlutterGeolocator: Creating service.
+12-27 16:18:12.099  8326  8326 D FlutterGeolocator: Binding to location service.
+12-27 16:18:12.107  8326  8326 D FlutterGeolocator: Flutter engine connected. Connected engine count 1
