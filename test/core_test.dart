@@ -332,11 +332,14 @@ void main() {
       expect(blocked(Sport.road, 'highway=steps'), isTrue);
     });
     test('course sur route ou trail', () {
-      expect(blocked(Sport.run, 'highway=path surface=ground'), isTrue);
+      // Sol meuble : signalé et évité, sans rendre le parcours impossible à la campagne.
+      final soft = judgeWay(Sport.run, {'highway': 'path', 'surface': 'ground'});
+      expect((soft.issue, soft.blocking), ('Sol meuble', false));
+      expect(blocked(Sport.run, 'highway=secondary'), isTrue);
       expect(blocked(Sport.run, 'highway=path surface=compacted'), isFalse);
       expect(blocked(Sport.run, 'highway=track tracktype=grade1'), isFalse);
       expect(blocked(Sport.run, 'highway=footway'), isFalse);
-      expect(blocked(Sport.run, 'highway=path'), isTrue);
+      expect(judgeWay(Sport.run, {'highway': 'path'}).issue, 'Chemin de qualité inconnue');
       expect(blocked(Sport.trail, 'highway=path surface=ground'), isFalse);
       expect(blocked(Sport.trail, 'highway=secondary'), isTrue);
     });
